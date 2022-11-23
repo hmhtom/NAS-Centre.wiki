@@ -1,1 +1,7 @@
-{}{}{}
+# Mutation
+
+## Add User
+
+```JSON
+{}
+```
